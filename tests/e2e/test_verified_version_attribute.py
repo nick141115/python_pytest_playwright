@@ -25,7 +25,6 @@ class TestVerifiedVersionAttribute(BaseTest):
     @allure.testcase("https://tfs.example.ru/tfs/exampletc1/DEP_PMO/_workitems/edit/1567178", "TestCase 1567178")
     def test_verified_version_attribute_display(self) -> None:
         """Атрибут 'Верифицированная версия', отображение в паспорте компонента/версии компонента/пакете компонента."""
-        # Атрибут "Верифицированная версия"_отображение в паспорте компонента /версии компонента/пакета компонента
         component_abab = "abab"
         abab_version = "2.0"
         abab_package = "2.0.6"

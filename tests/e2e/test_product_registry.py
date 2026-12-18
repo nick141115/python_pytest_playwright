@@ -60,7 +60,6 @@ class TestProductRegistry(BaseTest):
     @allure.severity(allure.severity_level.NORMAL)
     def test_product_registry_clicking_on_links(self) -> None:
         """Реестр продуктов, переход по ссылкам."""
-        # Реестр продуктов_переход по ссылкам
         with allure.step(
             "1. Пользователь с правами на чтение и редактирование паспортов продуктов авторизован в сервисе, открыта "
             "страница 'Продукты', вкладка 'Все продукты'."
@@ -122,7 +121,6 @@ class TestProductRegistry(BaseTest):
     @allure.severity(allure.severity_level.NORMAL)
     def test_product_registry_display(self) -> None:
         """Реестр продуктов, отображение."""
-        # Реестр продуктов_отображаение
         with allure.step(
             "1. Пользователь с правами на чтение и редактирование паспортов продуктов авторизован в сервисе, открыта "
             "страница 'Продукты', вкладка 'Все продукты'."
@@ -172,7 +170,6 @@ class TestProductRegistry(BaseTest):
     @pytest.mark.multiple_streams
     def test_product_registry_filter_verified_version_display(self) -> None:
         """Реестр продуктов, фильтр 'Верифицированная версия', отображение."""
-        # Реестр продуктов_фильтр Верифицированная версия_ отображение
         with allure.step(
             "1. Предусловие: Пользователь с правами на чтение паспортов компонентов и продуктов авторизован в сервисе, "
             "открыт реестр продуктов"
@@ -266,7 +263,6 @@ class TestProductRegistry(BaseTest):
     @allure.severity(allure.severity_level.TRIVIAL)
     def test_product_registry_favorites_tab_no_favorites(self) -> None:
         """Реестр продуктов, вкладка 'Избранное', нет избранного."""
-        # Реестр продуктов_вкладка Избранное_нет избранного
         with allure.step(
             "1. Пользователь с правами на чтение паспортов продуктов авторизован в сервисе, открыт реестр продуктов"
         ):
@@ -294,7 +290,6 @@ class TestProductRegistry(BaseTest):
     @pytest.mark.multiple_streams
     def test_product_registry_filter_component_composition(self) -> None:
         """Реестр продуктов, фильтр 'компонентный состав'."""
-        # Фильтр Компонентный состав_ реестр продуктов
         with allure.step("1. Пользователь авторизован в сервисе АР, открыт реестр продуктов, открыт блок фильтра."):
             self.component_page.click_on_link_products()
             self.product_page.click_on_link(
@@ -361,7 +356,6 @@ class TestProductRegistry(BaseTest):
 
         :param cleanup_favorites: Фикстура для очистки избранного после автотеста.
         """
-        # Реестр продуктов_добавить продукт/версию/сборку в избранное
         with allure.step(
             "1. Пользователь с правами на чтение и редактирование паспортов продуктов авторизован в сервисе, открыта "
             "страница 'Продукты', вкладка 'Все продукты'"
@@ -416,7 +410,6 @@ class TestProductRegistry(BaseTest):
     @allure.severity(allure.severity_level.NORMAL)
     def test_product_registry_remove_product_version_build_from_favorites(self) -> None:
         """Реестр продуктов, удалить продукт/версию/сборку из избранного."""
-        # Реестр продуктов_удалить продукт/версию/сборку из избранного
         with allure.step(
             "1. Пользователь с правами на чтение и редактирование паспортов продуктов авторизован в сервисе, открыт "
             "реестр продуктов"
@@ -459,7 +452,6 @@ class TestProductRegistry(BaseTest):
     @pytest.mark.multiple_streams
     def test_product_registry_filter_block_display(self) -> None:
         """Реестр продуктов, блок фильтра, отображение."""
-        # Реестр продуктов_блок фильтра_отображение
         with allure.step(
             "1. Предусловие: Пользователь с правами на чтение паспортов продуктов авторизован в сервисе, открыт реестр "
             "продуктов на вкладке 'Все продукты'"
@@ -504,7 +496,6 @@ class TestProductRegistry(BaseTest):
     @pytest.mark.multiple_streams
     def test_product_registry_filter_attack_surface(self) -> None:
         """Реестр продуктов, фильтр 'Поверхность атаки'."""
-        # Реестр продуктов_фильтр Поверхность атаки
         marked_up = "Размечена"
         not_marked_up = "Не размечена"
 
@@ -560,7 +551,6 @@ class TestProductRegistry(BaseTest):
     @pytest.mark.multiple_streams
     def test_product_registry_filter_verified_version(self) -> None:
         """Реестр продуктов, фильтр 'Верифицированная версия'."""
-        # Реестр продуктов_фильтр Верифицированная версия
         with allure.step(
             "1. Предусловие: Пользователь с правами на чтение паспортов продуктов авторизован в сервисе, открыт реестр "
             "продуктов на вкладке 'Все продукты'"
@@ -610,7 +600,6 @@ class TestProductRegistry(BaseTest):
     @pytest.mark.multiple_streams
     def test_product_registry_filter_programming_language_text(self) -> None:
         """Реестр продуктов, фильтр 'Язык программирования'."""
-        # Реестр продуктов_фильтр Язык программирования
         java = "Java"
         java_script = "JavaScript"
 
@@ -721,7 +710,6 @@ class TestProductRegistry(BaseTest):
     @allure.suite("Реестр продуктов, фильтр 'Пакетный менеджер'.")
     @allure.title("Реестр продуктов, фильтр 'Пакетный менеджер'.")
     @allure.id("1567413")
-    @allure.description("Баг: Элемент с текстом 'Не указан' не отображается.")
     @allure.link(
         "https://tfs.example.ru/tfs/exampletc1/DEP_PMO/_workitems/edit/1573561", LinkType.LINK, "TASK 1573561"
     )
@@ -730,7 +718,6 @@ class TestProductRegistry(BaseTest):
     @pytest.mark.multiple_streams
     def test_product_registry_filter_package_manager(self) -> None:
         """Реестр продуктов, фильтр 'Пакетный менеджер'."""
-        # Реестр продуктов_фильтр Пакетный менеджер
         pypi = "Pypi"
 
         with allure.step(
@@ -860,10 +847,6 @@ class TestProductRegistry(BaseTest):
     @allure.suite("Реестр продуктов, фильтр 'Ответственный за реализацию'.")
     @allure.title("Реестр продуктов, фильтр 'Ответственный за реализацию'.")
     @allure.id("1567412")
-    @allure.description(
-        "Баг или неправильный тест-кейс: иконка в виде крестика не отображается рядом с текстом 'Не указан';\n"
-        "Баг: Текст 'Пожалуйста, введите минимум 2 символа' не отображается на странице;"
-    )
     @allure.link(
         "https://tfs.example.ru/tfs/exampletc1/DEP_PMO/_workitems/edit/1577448", LinkType.LINK, "TASK 1577448"
     )
@@ -872,7 +855,6 @@ class TestProductRegistry(BaseTest):
     @pytest.mark.multiple_streams
     def test_product_registry_filter_responsible_for_implementation(self) -> None:
         """Реестр продуктов, фильтр 'Ответственный за реализацию'."""
-        # Реестр продуктов_фильтр Ответственный за реализацию
         with allure.step(
             "1. Предусловие: Пользователь с правами на чтение паспортов продуктов авторизован в сервисе, открыт реестр "
             "продуктов на вкладке 'Все продукты'"
@@ -1002,7 +984,6 @@ class TestProductRegistry(BaseTest):
     @allure.severity(allure.severity_level.MINOR)
     def test_product_search_invalid_data(self) -> None:
         """Реестр продуктов, поле поиска, невалидные данные."""
-        # Реестр продуктов_поле поиска_НЕ валидные данные
         with allure.step(
             "1. Пользователь с правами на чтение и редактирование паспортов продуктов авторизован в сервисе, открыта "
             "страница 'Продукты', вкладка 'Все продукты'."
@@ -1030,7 +1011,6 @@ class TestProductRegistry(BaseTest):
     @allure.severity(allure.severity_level.MINOR)
     def test_product_search_valid_data(self) -> None:
         """Реестр продуктов, поле поиска, валидные данные."""
-        # Реестр продуктов_поле поиска_валидные данные
         components_found = 1
 
         with allure.step(

@@ -73,7 +73,6 @@ class TestProductAssemblyPassport(BaseTest):
     @pytest.mark.multiple_streams
     def test_product_assembly_passport_filter_block_display(self) -> None:
         """Паспорт сборки продукта, блок фильтра, отображение."""
-        # Паспорт сборки продукта_ Блок фильтра_отображаение
         with allure.step(
             "1. Предусловие: Пользователь с правами редактирования и чтения паспортов продуктов и компонентов "
             "авторизован в сервисе. Открыт реестр продуктов, выбран продукт, выбрана версия продукта, выбрана сборка "
@@ -108,7 +107,6 @@ class TestProductAssemblyPassport(BaseTest):
     @pytest.mark.multiple_streams
     def test_product_assembly_passport_resetting_filter_values_refresh_page(self) -> None:
         """Паспорт сборки продукта, сброс значений фильтров, обновление страницы."""
-        # Паспорт сборки продукта_Сброс значений фильтров/обновление страницы
         total_components = 279
         components_found = 0
 
@@ -183,7 +181,6 @@ class TestProductAssemblyPassport(BaseTest):
     @pytest.mark.multiple_streams
     def test_product_assembly_passport_filter_component_type(self) -> None:
         """Паспорт сборки продукта, фильтр 'Тип компонента'."""
-        # Паспорт сборки продукта_Фильтр Тип компонента
         with allure.step(
             "1. Предусловие: Открыт паспорт сборки продукта, есть используемы компоненты, список используемых "
             "компонентов отображается в виде таблицы. Открыт блок фильтра."
@@ -256,7 +253,6 @@ class TestProductAssemblyPassport(BaseTest):
     @pytest.mark.multiple_streams
     def test_product_assembly_passport_filter_technical_radar_area(self) -> None:
         """Паспорт сборки продукта, фильтр 'Зона техрадара'."""
-        # Паспорт сборки продукта_Фильтр Зона техрадара
         with allure.step(
             "1. Предусловие: Открыт паспорт сборки продукта, есть используемые компоненты, список используемых "
             "компонентов отображается в виде таблицы. Открыт блок фильтра."
@@ -345,7 +341,6 @@ class TestProductAssemblyPassport(BaseTest):
     @pytest.mark.multiple_streams
     def test_product_assembly_passport_filter_security_function(self) -> None:
         """Паспорт сборки продукта, фильтр 'Функция безопасности'."""
-        # Паспорт сборки продукта_Фильтр Функция безопасности
         with allure.step(
             "1. Предусловие: Открыт паспорт сборки продукта, есть используемые компоненты, список используемых "
             "компонентов отображается в виде таблицы. Открыт блок фильтра."
@@ -430,7 +425,6 @@ class TestProductAssemblyPassport(BaseTest):
     @pytest.mark.multiple_streams
     def test_product_assembly_passport_filter_attack_surface(self) -> None:
         """Паспорт сборки продукта, фильтр 'Поверхность атаки'."""
-        # Паспорт сборки продукта_Фильтр Поверхность атаки
         with allure.step(
             "1. Предусловие: Открыт паспорт сборки продукта, есть используемые компоненты, список используемых "
             "компонентов отображается в виде таблицы. Открыт блок фильтра."
@@ -515,7 +509,6 @@ class TestProductAssemblyPassport(BaseTest):
     @pytest.mark.multiple_streams
     def test_product_assembly_passport_filter_verified_version(self) -> None:
         """Паспорт сборки продукта, фильтр 'Верифицированная версия'."""
-        # Паспорт сборки продукта_фильтр Верифицированная версия
         with allure.step(
             "1. Предусловие: Пользователь с правами на чтение паспортов компонентов и продуктов авторизован в сервисе. "
             "Открыт паспорт сборки продукта, открыт блок фильтров"
@@ -572,7 +565,6 @@ class TestProductAssemblyPassport(BaseTest):
     @pytest.mark.multiple_streams
     def test_product_assembly_passport_filter_links(self) -> None:
         """Паспорт сборки продукта, фильтр 'Ссылки'."""
-        # Паспорт сборки продукта_фильтр Сссылки
         there_are_links_to_source_code = "Есть ссылки на исходный код"
         no_links_to_source_code = "Нет ссылок на исходный код"
 
@@ -627,7 +619,6 @@ class TestProductAssemblyPassport(BaseTest):
     @pytest.mark.multiple_streams
     def test_product_assembly_passport_filter_approval_status(self) -> None:
         """Паспорт сборки продукта, фильтр 'Статус согласования'."""
-        # Паспорт сборки продукта_Фильтр Статус согласования
         with allure.step(
             "1. Предусловие: Открыт паспорт сборки продукта, есть используемые компоненты, список используемых "
             "компонентов отображается в виде таблицы. Открыт блок фильтра."

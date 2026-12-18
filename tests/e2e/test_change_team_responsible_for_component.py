@@ -61,7 +61,6 @@ class TestChangeTeamResponsibleForComponent(BaseTest):
     @allure.suite("Удалить ответственного за реализацию.")
     @allure.title("Удалить ответственного за реализацию.")
     @allure.id("1521324")
-    @allure.description("Баг: при выборе значения в combobox'е иногда значение не сохраняется.")
     @allure.link(
         "https://tfs.example.ru/tfs/exampletc1/DEP_PMO/_workitems/edit/1564961", LinkType.LINK, "TASK 1564961"
     )
@@ -74,7 +73,6 @@ class TestChangeTeamResponsibleForComponent(BaseTest):
 
         :param set_team_responsible_for_component: Фикстура возвращения ответственной команды к первоначальной.
         """
-        # Удалить Ответственного за реализацию
         with allure.step(
             "1. Предусловие: Пользователь с правами редактирования паспортов компонентов авторизован в сервисе, "
             "открыта страница 'Компоненты'. Есть компоненты для которых указаны: 'Ответственный за реализацию', "
@@ -102,7 +100,6 @@ class TestChangeTeamResponsibleForComponent(BaseTest):
     @allure.suite("Добавить ответственного за реализацию.")
     @allure.title("Добавить ответственного за реализацию.")
     @allure.id("1521322")
-    @allure.description("Баг: Текст 'Пожалуйста, введите минимум 3 символа' не отображается на странице.")
     @allure.link(
         "https://tfs.example.ru/tfs/exampletc1/DEP_PMO/_workitems/edit/1565847", LinkType.LINK, "TASK 1565847"
     )
@@ -112,7 +109,6 @@ class TestChangeTeamResponsibleForComponent(BaseTest):
 
         :param remove_implementation_manager: Фикстура удаления ответственного за реализацию (компонент accordsdk).
         """
-        # Добавить Ответственного за реализацию
         with allure.step(
             "1. Предусловие: Пользователь с правами редактирования паспортов компонентов авторизован в сервисе, "
             "открыта страница 'Компоненты'"
@@ -195,7 +191,6 @@ class TestChangeTeamResponsibleForComponent(BaseTest):
     @allure.suite("Изменить команду, ответственную за компонент.")
     @allure.title("Изменить команду, ответственную за компонент.")
     @allure.id("1521323")
-    @allure.description("Баг: при выборе значения в combobox'е иногда значение не сохраняется.")
     @allure.link(
         "https://tfs.example.ru/tfs/exampletc1/DEP_PMO/_workitems/edit/1565853", LinkType.LINK, "TASK 1565853"
     )
@@ -208,7 +203,6 @@ class TestChangeTeamResponsibleForComponent(BaseTest):
 
         :param set_team_responsible_for_component: Фикстура возвращения ответственной команды к первоначальной.
         """
-        # Изменить команду, ответственную за компонент
         senior_test_engineer = "Старший инженер-тестировщик"
 
         with allure.step(

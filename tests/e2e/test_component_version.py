@@ -50,7 +50,6 @@ class TestComponentVersion(BaseTest):
     @pytest.mark.multiple_streams
     def test_component_version_view_information(self) -> None:
         """Версия компонента, посмотреть сведения."""
-        # Версия компонента_ посмотреть сведения
         with allure.step(
             "1. Предусловие: Пользователь авторизован в сервисе, открыта страница 'Компоненты', выбран один из "
             "компонентов списка, выбрана версия компонента."
@@ -84,7 +83,6 @@ class TestComponentVersion(BaseTest):
     @allure.suite("Версия компонента, редактирование статуса.")
     @allure.title("Версия компонента, редактирование статуса.")
     @allure.id("1521334")
-    @allure.description("Баг: при выборе значения в combobox'е иногда значение не сохраняется.")
     @allure.link(
         "https://tfs.example.ru/tfs/exampletc1/DEP_PMO/_workitems/edit/1566860", LinkType.LINK, "TASK 1566860"
     )
@@ -95,7 +93,6 @@ class TestComponentVersion(BaseTest):
 
         :param set_development_status: Фикстура возвращения статуса разработки к первоначальному после автотеста.
         """
-        # Версия компонента_редактирование статуса
         with allure.step(
             "1. Предусловие: Пользователь с правами редактирования паспортов компонентов авторизован в сервисе, "
             "открыта страница 'Компоненты', выбран один из компонентов списка, выбрана версия компонента, статус "
@@ -142,7 +139,6 @@ class TestComponentVersion(BaseTest):
     @pytest.mark.multiple_streams
     def test_component_version_view_details(self) -> None:
         """Паспорт версии компонента, посмотреть сведения."""
-        # Паспорт версии компонента_ посмотреть сведения
         with allure.step(
             "1. Предусловие: Пользователь авторизован в сервисе, открыта страница 'Компоненты', выбран один из "
             "компонентов списка, выбрана версия компонента"

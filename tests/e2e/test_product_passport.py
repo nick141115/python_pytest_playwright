@@ -83,7 +83,6 @@ class TestProductPassport(BaseTest):
     @pytest.mark.multiple_streams
     def test_product_passport_component_composition_tab_display_filter(self) -> None:
         """Паспорт продукта, вкладка 'Компонентный состав', отображение фильтра."""
-        # Паспорт продукта_вкладка Компонентный состав_отображаение фильтра
         with allure.step(
             "1. Предусловие: Пользователь с правами редактирования и чтения паспортов продуктов и компонентов "
             "авторизован в сервисе. Открыт реестр продуктов, выбран продукт и открыт его паспорт на вкладке "
@@ -114,7 +113,6 @@ class TestProductPassport(BaseTest):
     @pytest.mark.multiple_streams
     def test_product_passport_component_composition_tab_resetting_filter_values_refresh_page(self) -> None:
         """Паспорт продукта, вкладка 'Компонентный состав', сброс значений фильтров, обновление страницы."""
-        # Паспорт продукта_вкладка Компонентный состав_Сброс значений фильтров_ обновление страницы
         with allure.step(
             "1. Предусловие: Пользователь с правами редактирования и чтения паспортов продуктов и компонентов "
             "авторизован в сервисе. Открыт реестр продуктов, выбран продукт и открыт его паспорт на вкладке "
@@ -171,7 +169,6 @@ class TestProductPassport(BaseTest):
     @pytest.mark.multiple_streams
     def test_product_passport_component_composition_tab_filter_approval_status_display(self) -> None:
         """Паспорт продукта, вкладка 'Компонентный состав', фильтр 'Статус согласования', отображение."""
-        # Паспорт продукта_вкладка Компонентный состав_фильтр Статус согласования_ отображение
         with allure.step(
             "1. Предусловие: Пользователь с правами редактирования и чтения паспортов продуктов и компонентов "
             "авторизован в сервисе. Открыт реестр продуктов, выбран продукт и открыт его паспорт на вкладке "
@@ -202,7 +199,6 @@ class TestProductPassport(BaseTest):
     @pytest.mark.multiple_streams
     def test_product_passport_component_composition_tab_filter_technical_radar_area_display(self) -> None:
         """Паспорт продукта, вкладка 'Компонентный состав', фильтр 'Зона техрадара', отображение."""
-        # Паспорт продукта_вкладка Компонентный состав_фильтр Зона техрадара_отображаение
         with allure.step(
             "1. Предусловие: Пользователь с правами редактирования и чтения паспортов продуктов и компонентов "
             "авторизован в сервисе. Открыт реестр продуктов, выбран продукт и открыт его паспорт на вкладке "
@@ -234,7 +230,6 @@ class TestProductPassport(BaseTest):
     @pytest.mark.multiple_streams
     def test_product_passport_filter_component_composition_versions_tab(self) -> None:
         """Фильтр 'Компонентный состав', паспорт продукта, вкладка 'Версии'."""
-        # Фильтр Компонентный состав_ паспорт продукта, вкладка Версии
         with allure.step(
             "1. Пользователь авторизован в сервисе АР, открыт паспорт продукта → вкладка 'Версии', открыт блок фильтра"
         ):
@@ -296,7 +291,6 @@ class TestProductPassport(BaseTest):
     @allure.suite("Паспорт продукта, вкладка 'Компонентный состав', фильтр 'Статус согласования'.")
     @allure.title("Паспорт продукта, вкладка 'Компонентный состав', фильтр 'Статус согласования'.")
     @allure.id("1565412")
-    @allure.description("Баг: Текст 'Всего <любое число> компонент(а/ов)' не отображается на странице.")
     @allure.link(
         "https://tfs.example.ru/tfs/exampletc1/DEP_PMO/_workitems/edit/1571131", LinkType.LINK, "TASK 1571131"
     )
@@ -305,7 +299,6 @@ class TestProductPassport(BaseTest):
     @pytest.mark.multiple_streams
     def test_product_passport_component_composition_tab_filter_approval_status(self) -> None:
         """Паспорт продукта, вкладка 'Компонентный состав', фильтр 'Статус согласования'."""
-        # Паспорт продукта_вкладка Компоненты_фильтр Статус согласования
         with allure.step(
             "1. Предусловие: Пользователь с правами редактирования и чтения паспортов продуктов и компонентов "
             "авторизован в сервисе. Открыт реестр продуктов, выбран продукт и открыт его паспорт на вкладке "
@@ -375,7 +368,6 @@ class TestProductPassport(BaseTest):
     @allure.suite("Паспорт продукта, вкладка 'Компонентный состав', фильтр 'Зона техрадара'.")
     @allure.title("Паспорт продукта, вкладка 'Компонентный состав', фильтр 'Зона техрадара'.")
     @allure.id("1565411")
-    @allure.description("Баг: Текст 'Всего <любое число> компонент(а/ов)' не отображается на странице.")
     @allure.link(
         "https://tfs.example.ru/tfs/exampletc1/DEP_PMO/_workitems/edit/1572639", LinkType.LINK, "TASK 1572639"
     )
@@ -383,7 +375,6 @@ class TestProductPassport(BaseTest):
     @pytest.mark.multiple_streams
     def test_product_passport_component_composition_tab_filter_technical_radar_area(self) -> None:
         """Паспорт продукта, вкладка 'Компонентный состав', фильтр 'Зона техрадара'."""
-        # Паспорт продукта_вкладка Компонентный состав_фильтр Зона техрадар
         with allure.step(
             "1. Предусловие: Пользователь с правами редактирования и чтения паспортов продуктов и компонентов "
             "авторизован в сервисе. Открыт реестр продуктов, выбран продукт и открыт его паспорт на вкладке "
@@ -492,7 +483,6 @@ class TestProductPassport(BaseTest):
     @pytest.mark.multiple_streams
     def test_product_passport_component_composition_tab_filter_combination(self) -> None:
         """Паспорт продукта, вкладка 'Компонентный состав', комбинация фильтров."""
-        # Паспорт продукта_вкладка Компонентный состав_комбинация фильтров
         with allure.step(
             "1. Предусловие: Пользователь с правами редактирования и чтения паспортов продуктов и компонентов "
             "авторизован в сервисе. Открыт реестр продуктов, выбран продукт и открыт его паспорт на вкладке "
@@ -655,7 +645,6 @@ class TestProductPassport(BaseTest):
     @allure.severity(allure.severity_level.NORMAL)
     def test_product_passport_delete_from_favorites(self) -> None:
         """Паспорт объекта продукта, удалить из избранного."""
-        # Пасторт объекта продукта_ удалить из Избранного
         with allure.step(
             "1. Пользователь с правами на чтение и редактирование паспортов продуктов авторизован в сервисе, открыта "
             "страница 'Продукты'"
@@ -770,7 +759,6 @@ class TestProductPassport(BaseTest):
 
         :param cleanup_favorites: Фикстура для очистки избранного после автотеста.
         """
-        # Паспорт объекта продукта_ добавить в Избранное
         with allure.step(
             "1. Пользователь с правами на чтение и редактирование паспортов продуктов авторизован в сервисе, открыта "
             "страница 'Продукты'"
@@ -878,8 +866,6 @@ class TestProductPassport(BaseTest):
 
         :param clear_comment_and_checkbox: Фикстура для очистки комментария и checkbox'а.
         """
-        # Паспорт продукта_ согласование отклонения от техрадара
-        # TODO проверить тест-кейс (его должны актуализировать), возможно нужно будет изменить автотест после этого
         comment = "a" * 1000
 
         with allure.step(

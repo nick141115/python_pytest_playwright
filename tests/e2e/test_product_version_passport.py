@@ -50,7 +50,6 @@ class TestProductVersionPassport(BaseTest):
     @allure.testcase("https://tfs.example.ru/tfs/exampletc1/DEP_PMO/_workitems/edit/1521374", "TestCase 1521374")
     def test_product_version_passport_component_composition_tab_display_filter(self) -> None:
         """Паспорт версии продукта, вкладка 'Компонентный состав', отображение фильтра."""
-        # Паспорт версии продукта_вкладка Компонентный состав_отображаение фильтра
         with allure.step(
             "1. Предусловие: Пользователь с правами редактирования и чтения паспортов продуктов и компонентов "
             "авторизован в сервисе. Открыт реестр продуктов, выбран продукт, выбрана версия продукта, открыт паспорт "
@@ -85,7 +84,6 @@ class TestProductVersionPassport(BaseTest):
     @allure.testcase("https://tfs.example.ru/tfs/exampletc1/DEP_PMO/_workitems/edit/1521389", "TestCase 1521389")
     def test_product_version_passport_component_composition_tab_resetting_filter_values_refresh_page(self) -> None:
         """Паспорт версии продукта, вкладка 'Компонентный состав', сброс значений фильтров, обновление страницы."""
-        # Паспорт версии продукта_вкладка Компонентный состав_Сброс значений фильтров/обновление страницы
         with allure.step(
             "1. Предусловие: Пользователь с правами редактирования и чтения паспортов продуктов и компонентов "
             "авторизован в сервисе. Открыт реестр продуктов, выбран продукт, версия продукта, открыт паспорт версии "
@@ -143,7 +141,6 @@ class TestProductVersionPassport(BaseTest):
     @allure.testcase("https://tfs.example.ru/tfs/exampletc1/DEP_PMO/_workitems/edit/1521375", "TestCase 1521375")
     def test_product_version_passport_component_composition_tab_filter_technical_radar_area_display(self) -> None:
         """Паспорт версии продукта, вкладка 'Компонентный состав', фильтр 'Зона техрадара', отображение."""
-        # Паспорт версии продукта_вкладка Компонентный состав_фильтр Зона техрадара_отображаение
         with allure.step(
             "1. Предусловие: Пользователь с правами редактирования и чтения паспортов продуктов и компонентов "
             "авторизован в сервисе. Открыт реестр продуктов, выбран продукт, выбрана версия продукта, открыт "
@@ -168,7 +165,6 @@ class TestProductVersionPassport(BaseTest):
     @allure.testcase("https://tfs.example.ru/tfs/exampletc1/DEP_PMO/_workitems/edit/1521377", "TestCase 1521377")
     def test_product_version_passport_component_composition_tab_filter_security_function_display(self) -> None:
         """Паспорт версии продукта, вкладка 'Компонентный состав', фильтр 'Функция безопасности', отображение."""
-        # Паспорт версии продукта_вкладка Компонентный состав_фильтр Функция безопасности_отображение
         with allure.step(
             "1. Предусловие: Пользователь с правами редактирования и чтения паспортов продуктов и компонентов "
             "авторизован в сервисе. Открыт реестр продуктов, выбран продукт, выбрана версия продукта, открыт "
@@ -200,7 +196,6 @@ class TestProductVersionPassport(BaseTest):
     @allure.testcase("https://tfs.example.ru/tfs/exampletc1/DEP_PMO/_workitems/edit/1521380", "TestCase 1521380")
     def test_product_version_passport_component_composition_tab_filter_attack_surface_display(self) -> None:
         """Паспорт версии продукта, вкладка 'Компонентный состав', фильтр 'Поверхность атаки', отображение."""
-        # Паспорт версии продукта_вкладка Компонентный состав _фильтр Поверхность атаки_отображение
         with allure.step(
             "1. Предусловие: Пользователь с правами редактирования и чтения паспортов продуктов и компонентов "
             "авторизован в сервисе. Открыт реестр продуктов, выбран продукт, выбрана версия продукта, открыт "
@@ -233,7 +228,6 @@ class TestProductVersionPassport(BaseTest):
     @allure.severity(allure.severity_level.CRITICAL)
     def test_product_version_passport_filter_component_composition_assemblies_tab(self) -> None:
         """Фильтр 'Компонентный состав', паспорт версии продукта, вкладка 'Сборки'."""
-        # Фильтр Компонентный состав_ паспорт версии продукта, вкладка Сборки
         with allure.step(
             "1. Пользователь авторизован в сервисе АР, открыт паспорт версии продукта → вкладка 'Сборки', открыт блок "
             "фильтра"
@@ -305,14 +299,12 @@ class TestProductVersionPassport(BaseTest):
     @allure.suite("Паспорт версии продукта, вкладка 'Компонентный состав', фильтр 'Зона техрадара'.")
     @allure.title("Паспорт версии продукта, вкладка 'Компонентный состав', фильтр 'Зона техрадара'.")
     @allure.id("1565414")
-    @allure.description("Баг: Текст 'Всего <любое число> компонент(а/ов)' не отображается на странице.")
     @allure.link(
         "https://tfs.example.ru/tfs/exampletc1/DEP_PMO/_workitems/edit/1572645", LinkType.LINK, "TASK 1572645"
     )
     @allure.testcase("https://tfs.example.ru/tfs/exampletc1/DEP_PMO/_workitems/edit/1565414", "TestCase 1565414")
     def test_product_version_passport_component_composition_tab_filter_technical_radar_area(self) -> None:
         """Паспорт версии продукта, вкладка 'Компонентный состав', фильтр 'Зона техрадара'."""
-        # Паспорт версии продукта_вкладка Компонентный состав_фильтр Зона техрадара
         with allure.step(
             "1. Предусловие: Пользователь с правами редактирования и чтения паспортов продуктов и компонентов "
             "авторизован в сервисе. Открыт реестр продуктов, выбран продукт, выбрана версия продукта, открыт паспорт "
@@ -410,14 +402,12 @@ class TestProductVersionPassport(BaseTest):
     @allure.suite("Паспорт версии продукта, вкладка 'Компонентный состав', фильтр 'Поверхность атаки'.")
     @allure.title("Паспорт версии продукта, вкладка 'Компонентный состав', фильтр 'Поверхность атаки'.")
     @allure.id("1565416")
-    @allure.description("Баг: Текст 'Всего <любое число> компонент(а/ов)' не отображается на странице.")
     @allure.link(
         "https://tfs.example.ru/tfs/exampletc1/DEP_PMO/_workitems/edit/1576542", LinkType.LINK, "TASK 1576542"
     )
     @allure.testcase("https://tfs.example.ru/tfs/exampletc1/DEP_PMO/_workitems/edit/1565416", "TestCase 1565416")
     def test_product_version_passport_component_composition_tab_filter_attack_surface(self) -> None:
         """Паспорт версии продукта, вкладка 'Компонентный состав', фильтр 'Поверхность атаки'."""
-        # Паспорт версии продукта_вкладка Компонентный состав_фильтр Поверхность атаки
         with allure.step(
             "1. Предусловие: Пользователь с правами редактирования и чтения паспортов продуктов и компонентов "
             "авторизован в сервисе. Открыт реестр продуктов, выбран продукт, выбрана версия продукта, открыт паспорт "
@@ -558,14 +548,12 @@ class TestProductVersionPassport(BaseTest):
     @allure.suite("Паспорт версии продукта, вкладка 'Компонентный состав', фильтр 'Функция безопасности'.")
     @allure.title("Паспорт версии продукта, вкладка 'Компонентный состав', фильтр 'Функция безопасности'.")
     @allure.id("1565415")
-    @allure.description("Баг: Текст 'Всего <любое число> компонент(а/ов)' не отображается на странице.")
     @allure.link(
         "https://tfs.example.ru/tfs/exampletc1/DEP_PMO/_workitems/edit/1576539", LinkType.LINK, "TASK 1576539"
     )
     @allure.testcase("https://tfs.example.ru/tfs/exampletc1/DEP_PMO/_workitems/edit/1565415", "TestCase 1565415")
     def test_product_version_passport_component_composition_tab_filter_security_function(self) -> None:
         """Паспорт версии продукта, вкладка 'Компонентный состав', фильтр 'Функция безопасности'."""
-        # Паспорт версии продукта_вкладка Компонентный состав_фильтр Функция безопасности
         with allure.step(
             "1. Предусловие: Пользователь с правами редактирования и чтения паспортов продуктов и компонентов "
             "авторизован в сервисе. Открыт реестр продуктов, выбран продукт, выбрана версия продукта, открыт "

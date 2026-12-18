@@ -42,7 +42,6 @@ class TestComponentType(BaseTest):
     @allure.suite("Установить тип компонента.")
     @allure.title("Установить тип компонента.")
     @allure.id("1521319")
-    @allure.description("Баг: при выборе значения в combobox'е иногда значение не сохраняется.")
     @allure.link(
         "https://tfs.example.ru/tfs/exampletc1/DEP_PMO/_workitems/edit/1564151", LinkType.LINK, "TASK 1564151"
     )
@@ -53,7 +52,6 @@ class TestComponentType(BaseTest):
 
         :param set_component_type: Фикстура возвращения типа компонента к первоначальному после автотеста.
         """
-        # Установить тип компонента
         with allure.step(
             "1. Предусловие: Пользователь с правами редактирования паспортов компонентов  авторизован в сервисе, "
             "открыта страница 'Компоненты'"
@@ -106,7 +104,6 @@ class TestComponentType(BaseTest):
     @allure.suite("Удалить тип компонента.")
     @allure.title("Удалить тип компонента.")
     @allure.id("1521321")
-    @allure.description("Баг: при выборе значения в combobox'е иногда значение не сохраняется.")
     @allure.link(
         "https://tfs.example.ru/tfs/exampletc1/DEP_PMO/_workitems/edit/1564161", LinkType.LINK, "TASK 1564161"
     )
@@ -117,7 +114,6 @@ class TestComponentType(BaseTest):
 
         :param set_component_type: Фикстура возвращения типа компонента к первоначальному после автотеста.
         """
-        # Удалить Тип компонента
         with allure.step(
             "1. Предусловие: Пользователь с правами редактирования паспортов компонентов  авторизован в сервисе, "
             "открыта страница 'Компоненты'"
@@ -149,7 +145,6 @@ class TestComponentType(BaseTest):
     @allure.suite("Изменить тип компонента.")
     @allure.title("Изменить тип компонента.")
     @allure.id("1521320")
-    @allure.description("Баг: при выборе значения в combobox'е иногда значение не сохраняется.")
     @allure.link(
         "https://tfs.example.ru/tfs/exampletc1/DEP_PMO/_workitems/edit/1564958", LinkType.LINK, "TASK 1564958"
     )
@@ -160,7 +155,6 @@ class TestComponentType(BaseTest):
 
         :param set_component_type: Фикстура возвращения типа компонента к первоначальному после автотеста.
         """
-        # Изменить тип компонента
         with allure.step(
             "1. Предусловие: Пользователь с правами редактирования паспортов компонентов авторизован в сервисе, "
             "открыта страница 'Компоненты'"
@@ -214,7 +208,6 @@ class TestComponentType(BaseTest):
     @pytest.mark.multiple_streams
     def test_component_type_default_value(self) -> None:
         """Тип компонента, значение по умолчанию."""
-        # Тип компонента_значение по умолчанию
         with allure.step("1. Предусловие: Пользователь авторизован в сервисе, открыта страница 'Компоненты'"):
             self.component_page.click_on_link(UITextElements.ALL_COMPONENTS_TAB)
 

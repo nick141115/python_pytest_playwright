@@ -99,7 +99,6 @@ class TestGroupMarkup(BaseTest):
     @pytest.mark.multiple_streams
     def test_group_markup_security_function_rejection(self) -> None:
         """Групповая разметка, функция безопасности, отказ."""
-        # Групповая разметка - Функция безопасности - отказ
         with allure.step(
             "1. Предусловие: Пользователь с правами редактирования паспортов продуктов авторизован в сервисе, открыт "
             "паспорт версии продукта на вкладке 'Компонентный состав', 'Функция безопасности' и 'Поверхность атаки' не "
@@ -128,7 +127,6 @@ class TestGroupMarkup(BaseTest):
     @pytest.mark.multiple_streams
     def test_group_markup_attack_surface_rejection(self) -> None:
         """Групповая разметка, поверхность атаки, отказ."""
-        # Групповая разметка - Поверхность атаки - отказ
         with allure.step(
             "1. Предусловие: Пользователь с правами редактирования паспортов продуктов авторизован в сервисе, открыт "
             "паспорт версии продукта на вкладке 'Компонентный состав', 'Функция безопасности' и 'Поверхность атаки' не "
@@ -156,7 +154,6 @@ class TestGroupMarkup(BaseTest):
     @allure.severity(allure.severity_level.NORMAL)
     def test_group_markup_attack_surface_unsuccessful(self) -> None:
         """Групповая разметка, поверхность атаки, неудачно."""
-        # Групповая разметка - Поверхность атаки - неудачно
         with allure.step(
             "1. Предусловие: Пользователь с правами редактирования паспортов продуктов авторизован в сервисе, открыт "
             "паспорт версии продукта на вкладке 'Компонентный состав', 'Функция безопасности' и 'Поверхность атаки' не "
@@ -186,7 +183,6 @@ class TestGroupMarkup(BaseTest):
     @allure.severity(allure.severity_level.MINOR)
     def test_group_markup_security_function_unsuccessful(self) -> None:
         """Групповая разметка, функция безопасности, неудачно."""
-        # Групповая разметка Функция безопасности - неудачно
         with allure.step(
             "1. Предусловие: Пользователь с правами редактирования паспортов продуктов авторизован в сервисе, открыт "
             "паспорт версии продукта на вкладке 'Компонентный состав', 'Функция безопасности' и 'Поверхность атаки' не "
@@ -223,7 +219,6 @@ class TestGroupMarkup(BaseTest):
 
         :param return_security_function_or_attack_surface_to_all_components: Фикстура для возвращения ФБ или ПА.
         """
-        # Групповая разметка - Функция безопасности
         first_checkbox = 1
         last_checkbox = 3
 
@@ -327,7 +322,6 @@ class TestGroupMarkup(BaseTest):
 
         :param return_security_function_or_attack_surface_to_all_components: Фикстура для возвращения ФБ или ПА.
         """
-        # Групповая разметка - Поверхность атаки
         first_checkbox = 1
         last_checkbox = 3
 

@@ -29,7 +29,6 @@ class TestProductObjects(BaseTest):
 
         :param cleanup_favorites: Фикстура для очистки избранного после автотеста.
         """
-        # Объекты продукта_сортировка
         bind9_dnsutils = "bind9-dnsutils"
         base_files = "base-files"
         coordinator_hw_5_assembly = "5.4.0.5177"

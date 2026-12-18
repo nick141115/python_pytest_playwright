@@ -41,7 +41,6 @@ class TestComponentPassport(BaseTest):
     @pytest.mark.multiple_streams
     def test_component_passport_is_unique(self) -> None:
         """Паспорт компонента уникален."""
-        # Паспорт компонента уникален
         with allure.step("1. Предусловие: Пользователь авторизован в сервисе, открыта страница 'Компоненты'"):
             self.component_page.click_on_link(UITextElements.ALL_COMPONENTS_TAB)
 
@@ -74,7 +73,6 @@ class TestComponentPassport(BaseTest):
     @allure.severity(allure.severity_level.CRITICAL)
     def test_component_passport_general_information(self) -> None:
         """Паспорт компонента, общая информация."""
-        # Паспорт компонента_общая информация
         tooltip = "Дата изменения файла в источнике хранения - Artifactory."
         pattern_date = re.compile(r"\d{2}\.\d{2}\.\d{4}\s\d{2}:\d{2}")
 
@@ -138,7 +136,6 @@ class TestComponentPassport(BaseTest):
     @pytest.mark.multiple_streams
     def test_component_passport_consumer_product_tab(self) -> None:
         """Паспорт компонента, вкладка 'Продукты-потребители'."""
-        # Паспорт компонента_вкладка  Продукты-потребители
         with allure.step(
             "1. Предусловие: Пользователь авторизован в сервисе, открыт паспорт компонента на вкладке "
             "'Продукты-потребители'"
@@ -183,7 +180,6 @@ class TestComponentPassport(BaseTest):
     @pytest.mark.multiple_streams
     def test_component_passport_consumer_component_tab(self) -> None:
         """Паспорт компонента, вкладка 'Компоненты-потребители'."""
-        # Паспорт компонента_вкладка Компоненты-потребители
         with allure.step(
             "1. Предусловие: Пользователь авторизован в сервисе, открыт паспорт компонента на вкладке "
             "'Компоненты-потребители'"
@@ -237,7 +233,6 @@ class TestComponentPassport(BaseTest):
     @pytest.mark.multiple_streams
     def test_unique_link_to_component_passport(self) -> None:
         """Уникальная ссылка на паспорт компонента."""
-        # Уникальная ссылка на паспорт компонента
         with allure.step(
             "1. Предусловие: Пользователь авторизован в сервисе, открыта страница 'Компоненты' → вкладка "
             "'Все компоненты'"
@@ -269,7 +264,6 @@ class TestComponentPassport(BaseTest):
     @pytest.mark.multiple_streams
     def test_consumer_components_tab_filter_display(self) -> None:
         """Паспорт компонента, вкладка 'Компоненты-потребители', отображение фильтра."""
-        # Паспорт компонента_вкладка Компоненты-потребители_отображение фильтра
         with allure.step(
             "1. Предусловие: Пользователь с правами редактирования и чтения паспортов продуктов и компонентов "
             "авторизован в сервисе. Открыт реестр компонентов, выбран компонент и открыт его паспорт на вкладке "
@@ -332,7 +326,6 @@ class TestComponentPassport(BaseTest):
     @pytest.mark.multiple_streams
     def test_component_passport_version_tab(self) -> None:
         """Паспорт компонента, вкладка 'Версии'."""
-        # Паспорт компонента_вкладка Версии
         with allure.step(
             "1. Предусловие: Пользователь авторизован в сервисе, открыт паспорт компонента на вкладке 'Версии'"
         ):
@@ -367,7 +360,6 @@ class TestComponentPassport(BaseTest):
     @pytest.mark.multiple_streams
     def test_follow_external_links_from_component_passport(self) -> None:
         """Перейти по внешним ссылкам из паспорта компонента."""
-        # Перейти по внешним ссылкам из паспорта компонента
         with allure.step("1. Предусловие: Пользователь авторизован в сервисе, открыта вкладка 'Компоненты'"):
             self.component_page.click_on_link(UITextElements.ALL_COMPONENTS_TAB)
 
@@ -411,7 +403,6 @@ class TestComponentPassport(BaseTest):
     @allure.suite("Паспорт компонента, вкладка 'Компоненты-потребители', фильтр 'Зона техрадара' (работа).")
     @allure.title("Паспорт компонента, вкладка 'Компоненты-потребители', фильтр 'Зона техрадара' (работа).")
     @allure.id("1565478")
-    @allure.description("Баг: Текст 'Всего <любое число> компонент(а/ов)' не отображается на странице.")
     @allure.link(
         "https://tfs.example.ru/tfs/exampletc1/DEP_PMO/_workitems/edit/1578257", LinkType.LINK, "TASK 1578257"
     )
@@ -420,7 +411,6 @@ class TestComponentPassport(BaseTest):
     @pytest.mark.multiple_streams
     def test_consumer_components_tab_filter_technical_radar_area(self) -> None:
         """Паспорт компонента, вкладка 'Компоненты-потребители', фильтр 'Зона техрадара' (работа)."""
-        # Паспорт компонента_вкладка Компоненты-потребители_фильтр Зона техрадара_работа
         component_count_first_symbol = 7
         component_count_last_symbol = -11
 
@@ -728,7 +718,6 @@ class TestComponentPassport(BaseTest):
     @pytest.mark.multiple_streams
     def test_list_of_component_versions_display_unsupported_versions(self) -> None:
         """Перечень версий компонента, отображение неподдерживаемых версий."""
-        # Перечень версий компонента_отображение неподдерживаемых версий
         with allure.step("1. Пользователь авторизован в сервисе, открыта страница 'Компоненты'"):
             self.component_page.click_on_link(UITextElements.ALL_COMPONENTS_TAB)
 
@@ -771,7 +760,6 @@ class TestComponentPassport(BaseTest):
     @allure.severity(allure.severity_level.CRITICAL)
     def test_component_passport_date_of_last_change_of_component_data(self) -> None:
         """Паспорт компонента, дата последнего изменения данных о компоненте."""
-        # Паспорт компонента_Дата последнего изменения данных о компоненте
         pattern_string = re.compile(r"\b(0[1-9]|[12]\d|3[01])\.(0[1-9]|1[0-2])\.\d{4}\s([01]\d|2[0-3]):[0-5]\d\b")
 
         with allure.step("1. Предусловие: Пользователь авторизован в сервисе, открыта страница 'Компоненты'"):

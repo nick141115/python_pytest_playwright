@@ -29,7 +29,6 @@ class TestComponentRegistry(BaseTest):
     @pytest.mark.multiple_streams
     def test_component_registry_display(self) -> None:
         """Реестр компонентов, отображение."""
-        # Реестр компонентов_отображаение
         version_4_5_0 = "4.5.0"
         system_io_pipelines = "System.IO.Pipelines"
         version_4_5 = "4.5"
@@ -145,7 +144,6 @@ class TestComponentRegistry(BaseTest):
     @pytest.mark.multiple_streams
     def test_component_registry_filter_verified_version_display(self) -> None:
         """Реестр компонентов, фильтр 'Верифицированная версия', отображение."""
-        # Реестр компонентов_фильтр Верифицированная версия_ отображение
         with allure.step(
             "1. Предусловие: Пользователь с правами на чтение паспортов компонентов авторизован в сервисе. Открыт "
             "реестр компонентов"
@@ -223,7 +221,6 @@ class TestComponentRegistry(BaseTest):
     @pytest.mark.multiple_streams
     def test_component_registry_filter_block_display(self) -> None:
         """Реестр компонентов, блок фильтра, отображение."""
-        # Реестр компонентов_блок фильтра_отображаение
         with allure.step(
             "1. Предусловие: Пользователь с правами на чтение паспортов компонентов авторизован в сервисе, открыт "
             "реестр компонентов на вкладке 'Все компоненты'"
@@ -269,7 +266,6 @@ class TestComponentRegistry(BaseTest):
     @pytest.mark.multiple_streams
     def test_component_registry_filter_technical_radar_area(self) -> None:
         """Реестр компонентов, фильтр 'Зона техрадара'."""
-        # Реестр компонентов_фильтр Зона техрадара
         with allure.step(
             "1. Предусловие: Пользователь с правами на чтение паспортов компонентов авторизован в сервисе, открыт "
             "реестр компонентов на вкладке 'Все компоненты', открыт блок фильтров"
@@ -374,7 +370,6 @@ class TestComponentRegistry(BaseTest):
     @pytest.mark.multiple_streams
     def test_component_registry_favorites_tab_no_favorites(self) -> None:
         """Реестр компонентов, вкладка 'Избранное', нет избранного."""
-        # Реестр компонентов_вкладка Избранное_нет избранного
         with allure.step(
             "1. Предусловие: Пользователь с правами на чтение паспортов компонентов авторизован в сервисе, открыт "
             "реестр компонентов на вкладке 'Все компоненты', отсутствуют избранные субъекты компонента"
@@ -402,7 +397,6 @@ class TestComponentRegistry(BaseTest):
     @pytest.mark.multiple_streams
     def test_component_search_invalid_data(self) -> None:
         """Поиск компонента, невалидные данные."""
-        # Поиск_невалидные данные
         with allure.step("1. Предусловие: Пользователь авторизован в сервисе, открыта страница 'Компоненты'"):
             self.component_page.click_on_link(UITextElements.ALL_COMPONENTS_TAB)
 
@@ -424,7 +418,6 @@ class TestComponentRegistry(BaseTest):
     @pytest.mark.multiple_streams
     def test_component_search_valid_data(self) -> None:
         """Поиск компонента, валидные данные."""
-        # Поиск_валидные данные
         components_found = 1
 
         with allure.step(
@@ -491,7 +484,6 @@ class TestComponentRegistry(BaseTest):
     @pytest.mark.multiple_streams
     def test_component_registry_clicking_on_links(self) -> None:
         """Реестр компонентов, переход по ссылкам."""
-        # Реестр компонентов_переход по ссылкам
         documentation_version_10_2 = "Документация (по версии 10.2)"
         component_fmt = "fmt"
         license_mit = "MIT"

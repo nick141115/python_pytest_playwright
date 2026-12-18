@@ -124,7 +124,6 @@ class TestComponentPackage(BaseTest):
     @allure.severity(allure.severity_level.CRITICAL)
     def test_component_package_view_information(self) -> None:
         """Пакет компонента, посмотреть сведения."""
-        # Пакет компонента_посмотреть сведения
         with allure.step(
             "1. Предусловие: Пользователь авторизован в сервисе, открыта страница 'Компоненты', выбран один из "
             "компонентов списка, выбрана версия компонента, выбран пакет."
@@ -197,7 +196,6 @@ class TestComponentPackage(BaseTest):
     @pytest.mark.multiple_streams
     def test_component_package_no_link_to_source_code(self) -> None:
         """Паспорт пакета компонента, отображение ЯП, нет ссылки на исходный код."""
-        # Паспорт пакета компонента_ отображение ЯП_Нет сылки на исходный код
         with allure.step(
             "1. Предусловие: Пользователь с правами на редактирование паспортов компонентов авторизован в сервисе. "
             "Открыт паспорт пакета компонента, нет ссылки на исходный код"
@@ -212,7 +210,6 @@ class TestComponentPackage(BaseTest):
     @allure.suite("Паспорт пакета компонента, отображение ЯП, есть ссылка на исходный код.")
     @allure.title("Паспорт пакета компонента, отображение ЯП, есть ссылка на исходный код.")
     @allure.id("1521344")
-    @allure.description("Баг: при добавлении ЯП иногда удаляются все ЯП из списка вместо добавления.")
     @allure.link(
         "https://tfs.example.ru/tfs/exampletc1/DEP_PMO/_workitems/edit/1567739", LinkType.LINK, "TASK 1567739"
     )
@@ -220,7 +217,6 @@ class TestComponentPackage(BaseTest):
     @allure.severity(allure.severity_level.CRITICAL)
     def test_component_package_there_is_link_to_source_code(self) -> None:
         """Паспорт пакета компонента, отображение ЯП, есть ссылка на исходный код."""
-        # Паспорт пакета компонента_ отображение ЯП_есть ссылка на исходный код
         with allure.step(
             "1. Предусловие: Пользователь с правами на редактирование паспортов компонентов авторизован в сервисе. "
             "Открыт паспорт пакета компонента, есть ссылка на исходный код"
@@ -242,7 +238,6 @@ class TestComponentPackage(BaseTest):
     @allure.suite("Паспорт пакета компонента, добавить ЯП.")
     @allure.title("Паспорт пакета компонента, добавить ЯП.")
     @allure.id("1521346")
-    @allure.description("Баг: при добавлении ЯП иногда удаляются все ЯП из списка вместо добавления.")
     @allure.link(
         "https://tfs.example.ru/tfs/exampletc1/DEP_PMO/_workitems/edit/1567748", LinkType.LINK, "TASK 1567748"
     )
@@ -254,7 +249,6 @@ class TestComponentPackage(BaseTest):
 
         :param delete_programming_languages: Фикстура удаления языков программирования.
         """
-        # Паспорт пакета компонента_ добавить ЯП
         with allure.step(
             "1. Предусловие: Пользователь с правами на редактирование паспортов компонентов авторизован в сервисе. "
             "Открыт паспорт пакета компонента, есть ссылка на исходный код"
@@ -292,8 +286,6 @@ class TestComponentPackage(BaseTest):
     @allure.severity(allure.severity_level.NORMAL)
     def test_component_package_remove_manual_source_code_link_confirm_deletion(self) -> None:
         """Паспорт пакета компонента, удалить ручную ссылку на исходный код, подтвердить удаление."""
-        # Паспорт пакета компонента_Удалить ручную ссылку на исходный код_подтврдить удаление
-        # TODO когда сервис станет работать стабильно добавить фикстуру проверки удаления ссылки после теста
         with allure.step(
             "1. Пользователь с правами на редактирование паспортов компонентов и продуктов авторизован в сервисе. "
             "Открыт паспорт пакета компонента, ссылка на внешний исходный код введена вручную"
@@ -350,7 +342,6 @@ class TestComponentPackage(BaseTest):
 
         :param remove_links: Фикстура удаления ссылок.
         """
-        # Паспорт пакета компонента_Ручной ввод ссылки на исходный код
         with allure.step(
             "1. Пользователь с правами на редактирование паспортов компонентов и продуктов авторизован в "
             "сервисе. Открыт паспорт пакета компонента, ссылка на внешний исходный код отсутствует"
@@ -411,8 +402,6 @@ class TestComponentPackage(BaseTest):
 
         :param return_link_from_source_fixture: Фикстура для возвращения ссылки из источника.
         """
-        # Паспорт пакета компонента_Редактирование ссылки на исходный код
-        # TODO проверить тест-кейс (его должны актуализировать), возможно нужно будет изменить автотест после этого
         link_tfs = (
             "http://tfs.example.ru/tfs/exampletc1/TDCode/_versionControl?path=%24%2FTDCode%2Fcontrib"
             "%2Faccordsdk%2Ftrunk"
@@ -467,8 +456,6 @@ class TestComponentPackage(BaseTest):
     @allure.severity(allure.severity_level.CRITICAL)
     def test_component_package_return_autolink_to_source_code_confirm_change_source_code_is_internal(self) -> None:
         """Паспорт пакета компонента, вернуть автоссылку на исходный код, подтвердить изменение (Исход. код внутр.)."""
-        # Паспорт пакета компонента_Вернуть автоссылку на исходный код_подтвердить изменение
-        # TODO проверить тест-кейс (его должны актуализировать), возможно нужно будет изменить автотест после этого
         with allure.step(
             "1. Пользователь с правами на редактирование паспортов компонентов и продуктов авторизован в сервисе. "
             "Открыт паспорт пакета компонента, ссылки на исходный код полученные автоматически были изменены вручную"
@@ -518,7 +505,6 @@ class TestComponentPackage(BaseTest):
     @allure.severity(allure.severity_level.CRITICAL)
     def test_component_package_view_details_all_tabs(self) -> None:
         """Паспорт пакета компонента, посмотреть сведения (все вкладки)."""
-        # Паспорт пакета компонента_посмотреть сведения (все вкладки)
         package = "6.2.7.18"
         first_package_in_table = "1.5.285"
         assembly = "debian9.amd64.buildd_trunk"

@@ -32,7 +32,6 @@ class TestConsumerComponentsTab(BaseTest):
         "значений фильтров, обновление страницы."
     )
     @allure.id("1522372")
-    @allure.description("Баг: Текст 'Всего <любое число> компонент(а/ов)' не отображается на странице.")
     @allure.link(
         "https://tfs.example.ru/tfs/exampletc1/DEP_PMO/_workitems/edit/1553709", LinkType.LINK, "TASK 1553709"
     )
@@ -40,7 +39,6 @@ class TestConsumerComponentsTab(BaseTest):
     @pytest.mark.multiple_streams
     def test_consumer_components_tab_resetting_filter_values_refresh_page(self) -> None:
         """Вкладка 'Компоненты-потребители', сброс значений фильтров, обновление страницы."""
-        # Паспорт компонента/версии компонента/конфигурации компонента_вкладка Компоненты-потребители_Сброс значений фил
         with allure.step(
             "1. Предусловие: Пользователь с правами редактирования и чтения паспортов продуктов и компонентов "
             "авторизован в сервисе. Открыт реестр компонентов, выбран компонент, открыт паспорт компонента на "
@@ -153,7 +151,6 @@ class TestConsumerComponentsTab(BaseTest):
     @pytest.mark.multiple_streams
     def test_component_passport_consumer_components_tab_technical_radar_zone_filter_display(self) -> None:
         """Паспорт компонента, вкладка 'Компоненты-потребители', фильтр 'Зона техрадара', отображение."""
-        # Паспорт компонента_вкладка Компоненты-потребители_фильтр Зона техрадара_отображаение
         with allure.step(
             "1. Предусловие: Пользователь с правами редактирования и чтения паспортов продуктов и компонентов "
             "авторизован в сервисе. Открыт реестр компонентов, выбран компонент и открыт его паспорт на вкладке "

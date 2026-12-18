@@ -49,7 +49,6 @@ class TestComponentConfiguration(BaseTest):
     @pytest.mark.multiple_streams
     def test_component_configuration(self) -> None:
         """Конфигурация компонента."""
-        # Конфигурация компонента
         with allure.step(
             "1. Предусловие: Пользователь авторизован в сервисе, открыта страница 'Компоненты', выбран один из "
             "компонентов списка, выбрана версия компонента, выбран пакет, выбрана сборка пакета"
@@ -109,7 +108,6 @@ class TestComponentConfiguration(BaseTest):
     @pytest.mark.multiple_streams
     def test_component_configuration_view_details_all_tabs(self) -> None:
         """Конфигурация компонента, посмотреть сведения (все вкладки)."""
-        # Конфигурация компонента_посмотреть сведения (все вкладки)
         with allure.step(
             "1. Предусловие: Пользователь авторизован в сервисе, открыта страница 'Компоненты', выбран один из "
             "компонентов списка, выбрана версия компонента, выбран пакет, выбрана сборка пакета"

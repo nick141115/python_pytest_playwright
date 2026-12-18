@@ -17,7 +17,6 @@ from tests.base.base_test import BaseTest
 @allure.parent_suite("Перенос разметки.")
 @allure.epic("Перенос разметки.")
 @allure.sub_suite("Перенос разметки.")
-# TODO раскомментировать функционал связанный с проверкой прогресс-бара, когда починят баг и когда восстановят разметку
 class TestTransferOfMarkings(BaseTest):
     """Перенос разметки."""
 
@@ -33,7 +32,6 @@ class TestTransferOfMarkings(BaseTest):
     @allure.suite("Паспорт продукта, ручной перенос разметки по статусу согласования.")
     @allure.title("Паспорт продукта, ручной перенос разметки по статусу согласования.")
     @allure.id("1585524")
-    @allure.description("Баги: прогресс-бар и неверная разметка.")
     @allure.link(
         "https://tfs.example.ru/tfs/exampletc1/DEP_PMO/_workitems/edit/1607284", LinkType.LINK, "TASK 1607284"
     )
@@ -378,7 +376,6 @@ class TestTransferOfMarkings(BaseTest):
     @allure.severity(allure.severity_level.MINOR)
     def test_transfer_of_markings_cancel(self) -> None:
         """Ручной перенос ПА и ФБ, окно 'Перенос разметки', Отмена."""
-        # Ручной перенос ПА и ФБ_Окно Перенос разметки_Отмена
         with allure.step(
             "1. Пользователь с правами на редактирование паспортов компонентов и продуктов авторизован в сервисе. "
             "Открыт паспорт версии продукта, вкладка 'Компонентный состав'"
@@ -427,7 +424,6 @@ class TestTransferOfMarkings(BaseTest):
     @allure.severity(allure.severity_level.CRITICAL)
     def test_transfer_of_markings_within_version_of_one_product_transfer_error(self) -> None:
         """Ручной перенос ПА и ФБ в рамках версии одного продукта, ошибка переноса."""
-        # Ручной перенос ПА и БФ в рамках версии одного продукта_ошибка переноса
         with allure.step(
             "1. Пользователь с правами на редактирование паспортов компонентов и продуктов авторизован в сервисе. "
             "Открыт паспорт версии продукта, вкладка 'Компонентный состав' (паспорт версии в которую переносим "
@@ -492,7 +488,6 @@ class TestTransferOfMarkings(BaseTest):
     @allure.severity(allure.severity_level.MINOR)
     def test_transfer_of_markings_fields_product_and_version_validation(self) -> None:
         """Перенос разметки, поля 'Продукт' и 'Версия', валидация."""
-        # Паспорт версии продукта, вкладка Компонентный состав_Окно Перенос разметки_ поле Продукт/Версия_ валидация
         with allure.step(
             "1. Пользователь с правами на редактирование  паспортов компонентов и  продуктов авторизован в "
             "сервисе. Открыт паспорт версии продукта, вкладка 'Компонентный состав', выбраны компоненты для "
@@ -520,7 +515,6 @@ class TestTransferOfMarkings(BaseTest):
     @allure.suite("Перенос разметки, поле 'Продукт'.")
     @allure.title("Перенос разметки, поле 'Продукт'.")
     @allure.id("1545374")
-    @allure.description("Баг: 'Ничего НА найдено'")
     @allure.link(
         "https://tfs.example.ru/tfs/exampletc1/DEP_PMO/_workitems/edit/1620259", LinkType.LINK, "TASK 1620259"
     )
@@ -528,8 +522,6 @@ class TestTransferOfMarkings(BaseTest):
     @allure.severity(allure.severity_level.NORMAL)
     def test_transfer_of_markings_field_product(self) -> None:
         """Перенос разметки, поле 'Продукт'."""
-        # Паспорт версии продукта, вкладка Компонентный состав_Окно Перенос разметки_ поле Продукт
-        # TODO проверить тест-кейс (его должны актуализировать), возможно нужно будет изменить автотест после этого
         with allure.step(
             "1. Пользователь с правами на редактирование ВСЕХ паспортов компонентов и ВСЕХ продуктов авторизован в "
             "сервисе. Открыт паспорт версии продукта, вкладка 'Компонентный состав', выбраны компоненты для переноса "
@@ -592,8 +584,6 @@ class TestTransferOfMarkings(BaseTest):
     @allure.severity(allure.severity_level.NORMAL)
     def test_transfer_of_markings_field_version(self) -> None:
         """Перенос разметки, поле 'Версия'."""
-        # Паспорт версии продукта, вкладка Компонентный составОкно Перенос разметки_ поле Версия
-
         version_four_eight = "4.4.8"
 
         with allure.step(
@@ -650,8 +640,6 @@ class TestTransferOfMarkings(BaseTest):
     @allure.severity(allure.severity_level.CRITICAL)
     def test_transfer_of_markings_within_different_products(self) -> None:
         """Ручной перенос разметки ПА и ФБ в рамках разных продуктов."""
-        # Ручной перенос разметки ПА и ФБ в рамках разных продуктов
-        # TODO проверить тест-кейс (его должны актуализировать), возможно нужно будет изменить автотест после этого
         checkbox_first = 0
         chosen = "выбрано: 309"
         markup_has_been_partially_moved = (
